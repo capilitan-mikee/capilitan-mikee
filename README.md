@@ -51,6 +51,19 @@ Bachelor of Science in Information Technology *(2023 – Present)*
 
 ---
 
+## GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=capilitan-mikee&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=capilitan-mikee&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=capilitan-mikee&theme=github-compact&hide_border=true" alt="GitHub Activity Graph" />
+</p>
+
+---
+
 ## Contact Information
 
 - **Portfolio:** [mikee-capilitan.vercel.app](https://mikee-capilitan.vercel.app)
