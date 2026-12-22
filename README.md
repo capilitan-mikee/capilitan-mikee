@@ -16,6 +16,10 @@ I am currently seeking an On-the-Job Training (OJT) opportunity requiring 500 ho
 
 ## Technical Skills
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,tailwind,bootstrap,java,mysql,git,github,vscode,vercel&perline=14" alt="Tech Stack Icons" />
+</p>
+
 - **Programming Languages:** PHP, JavaScript, TypeScript, Java, SQL, HTML5, CSS3
 - **Frameworks & Libraries:** Laravel, React, Next.js, Inertia.js, Tailwind CSS, Bootstrap
 - **Databases:** MySQL, MariaDB
@@ -48,19 +52,6 @@ A custom-developed e-commerce website for a clothing business, featuring product
 
 **Polytechnic University of the Philippines – Taguig Campus**  
 Bachelor of Science in Information Technology *(2023 – Present)*
-
----
-
-## GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=capilitan-mikee&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=capilitan-mikee&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=capilitan-mikee&theme=github-compact&hide_border=true" alt="GitHub Activity Graph" />
-</p>
 
 ---
 
